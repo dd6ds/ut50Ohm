@@ -136,7 +136,7 @@ const Screens = (() => {
             el("p", {}, el("a", { href: "https://www.bundesnetzagentur.de/amateurfunk" }, "bundesnetzagentur.de/amateurfunk"),
                 " · ", el("a", { href: "https://www.govdata.de/dl-de/by-2-0" }, "dl-de/by-2-0")),
             el("h2", {}, "Software"),
-            el("p", {}, "ut50Ohm: AGPL-3.0. Formelsatz: KaTeX (MIT). Lehrgang: 50ohm.de (Inhalte CC BY 4.0)."),
+            el("p", {}, "ut50Ohm: GPL-3.0. Formelsatz: KaTeX (MIT). Lehrgang: 50ohm.de (Inhalte CC BY 4.0, Generator AGPL-3.0)."),
             el("p", {}, el("a", { href: "https://github.com/DARC-e-V/50ohm-pocket" }, "github.com/DARC-e-V/50ohm-pocket")),
             el("p", {}, "Fehler in Fragen bitte an fragenkatalog@darc.de melden."),
             el("h2", {}, "Lernstand"),

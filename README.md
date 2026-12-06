@@ -128,8 +128,19 @@ Das Skript braucht Python 3 und `pdftoppm` (Paket poppler-utils).
 
 ## Lizenzen
 
-- ut50Ohm: GNU AGPL 3.0 (`LICENSE`)
+ut50Ohm selbst (Programm, Oberfläche, Trainer-Seiten in `src/`, `qml/`,
+`www/` und die Skripte in `tools/`) steht unter der **GNU General Public
+License, Version 3** (`LICENSE`).
+
+Mitgelieferte Teile anderer behalten ihre eigene Lizenz:
+
 - Prüfungsfragen: Bundesnetzagentur, Datenlizenz Deutschland – Namensnennung –
-  Version 2.0; Aufbereitung, Bilder und Kapitel: 50Ohm pocket (DARC e.V., AGPL 3.0)
-- Lehrgang 50ohm.de: Inhalte CC BY 4.0, Generator AGPL 3.0 (DARC e.V.)
-- KaTeX: MIT (`www/katex/LICENSE`)
+  Version 2.0. Aufbereitung, Bilder und Kapitel aus 50Ohm pocket (DARC e.V.,
+  GNU AGPL 3.0), in `assets/www-data.tar.gz`.
+- Lehrgang 50ohm.de (`assets/course.tar.gz`, von `tools/build-course.sh`
+  erzeugt): Inhalte CC BY 4.0; die Skripte und Vorlagen des Generators
+  (DARC e.V.) GNU AGPL 3.0.
+- KaTeX: MIT (`www/katex/LICENSE`).
+
+Die GPL 3 erlaubt ausdrücklich, ein Programm mit Teilen unter der AGPL 3 zu
+verbinden (GPL 3, Abschnitt 13); für diese Teile gilt weiter die AGPL 3.
