@@ -73,7 +73,11 @@ Ein Telefon mit 26.04 bekommt seine Version mit
 Paketprüfung (click-reviewers-tools) kennt 26.04-1.x noch nicht; dieser
 Build läuft deshalb ohne sie.
 
-GitHub Actions baut beide Pakete bei einem Tag `v*` (siehe
+GitHub Actions baut nach jedem Commit (Push auf einen beliebigen Branch)
+beide Pakete samt Offline-Lehrgang; sie liegen danach unter „Actions“ beim
+jeweiligen Lauf als Artefakt `ut50ohm-<version>-arm64` (30 Tage). Ein Tag
+`v<version>` veröffentlicht sie zusätzlich als GitHub-Release. Commits, die
+nur README oder Screenshots ändern, lösen keinen Build aus (siehe
 `.github/workflows/build.yml`).
 
 ## Im OpenStore veröffentlichen
