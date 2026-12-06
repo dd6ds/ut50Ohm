@@ -1,0 +1,16 @@
+clickable_minimum_required: 8.10.0
+
+builder: cmake
+kill: ut50ohm
+
+# Ubuntu Touch 24.04-1.x with Qt 5. manifest.json.in and the AppArmor file
+# take framework, version suffix and policy from clickable.
+restrict_arch: arm64
+framework: ubuntu-touch-24.04-1.x
+
+dependencies_target:
+  - qtdeclarative5-dev
+  - qtwebengine5-dev
+
+build_args:
+  - -DCMAKE_BUILD_TYPE=Release

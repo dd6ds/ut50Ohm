@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ut50Ohm
+Comment=Lernen für die Amateurfunkprüfung
+Exec=ut50ohm
+Icon=ut50ohm.png
+Terminal=false
+Type=Application
+Categories=Education;
+X-Lomiri-Touch=true

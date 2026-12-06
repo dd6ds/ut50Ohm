@@ -1,0 +1,28 @@
+# Build output and clickable state
+build/
+.clickable/
+*.click
+
+# Compiled translations (generated from i18n/*.ts at build time)
+*.qm
+
+# Qt Creator / CMake leftovers outside build/
+*.pro.user*
+CMakeLists.txt.user*
+CMakeCache.txt
+CMakeFiles/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Generated trainer data; kept as assets/www-data.tar.gz
+www/data/
+www/img/
+www/pdf/
+
+# Built by tools/build-course.sh
+assets/course.tar.gz

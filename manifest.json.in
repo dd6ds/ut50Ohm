@@ -1,0 +1,17 @@
+{
+  "name": "ut50ohm",
+  "title": "ut50Ohm",
+  "version": "@APP_VERSION@-$ENV{CLICK_FRAMEWORK_BASE}",
+  "description": "Lernen für die Amateurfunkprüfung (Klassen N, E, A) mit den Daten von 50ohm.de (inoffiziell)",
+  "maintainer": "Dennis <dd6ds@eclipso.de>",
+  "architecture": "@CLICK_ARCH@",
+  "framework": "$ENV{CLICK_FRAMEWORK}",
+  "hooks": {
+    "ut50ohm": {
+      "apparmor": "ut50ohm.apparmor",
+      "desktop": "ut50ohm.desktop"
+    }
+  },
+  "type": "app",
+  "icon": "ut50ohm.png"
+}
