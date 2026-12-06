@@ -3,10 +3,14 @@ clickable_minimum_required: 8.10.0
 builder: cmake
 kill: ut50ohm
 
-# Ubuntu Touch 24.04-1.x with Qt 5. manifest.json.in and the AppArmor file
-# take framework, version suffix and policy from clickable.
+# Ubuntu Touch 24.04-1.x with Qt 5 by default; CLICKABLE_FRAMEWORK selects
+# another one (./build.sh all builds 24.04-1.x and 26.04-1.x). manifest.json.in
+# and the AppArmor file take framework, version suffix and policy from
+# clickable, so each framework gets its own version (0.1.0-24.04-1.x,
+# 0.1.0-26.04-1.x) and its own build directory.
 restrict_arch: arm64
 framework: ubuntu-touch-24.04-1.x
+build_dir: ${ROOT}/build/${CLICK_FRAMEWORK_BASE}/${ARCH_TRIPLET}/app
 
 dependencies_target:
   - qtdeclarative5-dev

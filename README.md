@@ -63,8 +63,37 @@ Wie bei den anderen utXxx-Apps mit Clickable (nur Docker nötig):
     ./build.sh            # Click-Paket nach build/aarch64-linux-gnu/app/
     ./build.sh phone      # bauen, per USB installieren und starten
 
-GitHub Actions baut das Paket bei einem Tag `v*` (siehe
+Für beide Ubuntu-Touch-Versionen auf einmal:
+
+    ./build.sh all        # dist/ut50ohm_<version>-24.04-1.x_arm64.click
+                          # dist/ut50ohm_<version>-26.04-1.x_arm64.click
+
+Ein Telefon mit 26.04 bekommt seine Version mit
+`CLICKABLE_FRAMEWORK=ubuntu-touch-26.04-1.x ./build.sh phone`. Die
+Paketprüfung (click-reviewers-tools) kennt 26.04-1.x noch nicht; dieser
+Build läuft deshalb ohne sie.
+
+GitHub Actions baut beide Pakete bei einem Tag `v*` (siehe
 `.github/workflows/build.yml`).
+
+## Im OpenStore veröffentlichen
+
+Beide Pakete gehören zur selben App `ut50ohm`. Die Versionsnummer trägt die
+Ubuntu-Touch-Version als Zusatz (`0.1.0-24.04-1.x`, `0.1.0-26.04-1.x`), so
+sind die Versionen verschieden, wie es der OpenStore verlangt. Der OpenStore
+bietet jedem Telefon die neueste Version an, deren Framework dazu passt.
+
+1. Auf [open-store.io](https://open-store.io/) anmelden, unter „Manage“ die
+   App einmal anlegen (Name `ut50ohm`) und Beschreibung, Screenshots und
+   Lizenz eintragen.
+2. Bei der App „New Revision“ wählen und
+   `ut50ohm_0.1.0-24.04-1.x_arm64.click` hochladen, danach auf dieselbe Weise
+   `ut50ohm_0.1.0-26.04-1.x_arm64.click`.
+
+Alternativ mit Clickable und dem API-Schlüssel aus dem OpenStore-Profil:
+
+    clickable publish --apikey <SCHLÜSSEL>                       # 24.04-1.x
+    CLICKABLE_FRAMEWORK=ubuntu-touch-26.04-1.x clickable publish --apikey <SCHLÜSSEL>
 
 ## Offline
 

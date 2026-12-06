@@ -1,5 +1,6 @@
 # Build output and clickable state
 build/
+dist/
 .clickable/
 *.click
 
